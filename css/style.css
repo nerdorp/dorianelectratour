@@ -1,0 +1,694 @@
+html {
+	scroll-behavior: smooth; /* enables scrolling animation after clicking on a navigation item */
+	scroll-padding-top: 40px; /* Matches the height of your fixed .navigation bar */
+}
+
+.container {
+	width: 100vw; /* makes sure that the "container" div is stretched to the left and right edges of our web browser */
+	height: auto;
+}
+
+body {
+	background: url(../images/ground-and-wall-concrete-texture-details-high-quality-free-photo.jpg);
+}
+
+section {
+	position: relative; /* This is needed so that all of our CSS positionings will work within all of our sections */
+}
+
+/* Typography */
+
+/* For Headers/Titles */
+.signature {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -65%);
+	background: url(../images/dorian_signature-removebg-preview.pdf);
+	width: 1000px;
+	height: auto;
+}
+
+.socials {
+	position: absolute;
+	width: 500px;
+	height: auto;
+	background: url("../images/socials.png");
+	background-size: cover;
+	left: 32%;
+	top: 68%;
+}
+
+.bbh-bartle-regular {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+	font-family: BBH Bartle;
+	font-size: 2em;
+	color: black;
+	position: absolute;
+	left: 50%;
+	top: 65%;
+	transform: translate(-50%,-65%);
+}
+
+
+/* For Subheaders */
+h2 {
+	font-family: BBH Bartle;
+	font-size: 2em;
+	color: white;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%); /* translateX only moves the object horizontally */
+	top: 32px;
+	text-align: center;
+}
+
+/* For Captions */
+h4 {
+	font-family: BBH Bartle;
+	font-size: 1em;
+	color: white;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+	bottom: 40px;
+}
+
+/* Navigation Bar */
+.navigation {
+	width: 100vw;
+	height: 40px;
+	background: black;
+	position: fixed; /* Here, we use fixed positioning so that our nav bar always stays on top of the page */
+	z-index: 1; /* having a z-index larger than 0 ensures that our nav bar is on top of other content on the page */
+}
+
+ul {
+	font-family: BBH Bartle;
+	list-style: none; /* this removes bullet points on our "list" */
+	margin-top: 10px;
+	margin-left: 20px;
+	margin-right: 20px;
+	font-size: 1em;
+}
+
+li {
+	float: right; /* makes all of our links on the right side of the nav bar */
+	margin-left: 20px; /* gives 20px of spacing between each text link */
+}
+
+a {
+	color: white;
+	text-decoration: none; /* removes the underline and blue color of our text links */
+}
+
+li:last-child { /* last-child only targets the last item on our list, which is our home page link */
+	float: left; /* make sure that the home page link is on the left of the page, not the right */
+	margin-left: 0px;
+}
+
+
+/* Home Page CSS */
+
+.home { /* this is the hero image area */
+	width: 100vw; /* makes sure that this section stretches to the entire width of the web browser */
+	height: 100vh; /* same idea but for the vertical height of the web browser */
+	background: 
+	opacity: 100%;
+}
+
+
+.one {
+	width: 1000px; /* this section has a fixed width. I recommend doing this for everything outside of the hero image section */
+	height: 100vh;
+	margin: auto; /* makes sure that the section is centered on the page */
+}
+
+.date1 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 150px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date1:hover {
+	transform: color;
+	color: white;
+}
+
+.date2 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 180px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date2:hover {
+	transform: color;
+	color: white;
+}
+
+.date3 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 210px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date3:hover {
+	transform: color;
+	color: white;
+}
+
+.date4 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 240px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;	
+	transition: 0.5s;
+}
+.date4:hover {
+	transform: color;
+	color: white;
+}
+
+.date5 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 270px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date5:hover {
+	transform: color;
+	color: white;
+}
+
+.date6 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 300px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date6:hover {
+	transform: color;
+	color: white;
+}
+
+.date7 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 330px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date7:hover {
+	transform: color;
+	color: white;
+}
+
+.date8 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 360px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date8:hover {
+	transform: color;
+	color: white;
+}
+
+.date9 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 390px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date9:hover {
+	transform: color;
+	color: white;
+}
+
+.date10 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 420px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date10:hover {
+	transform: color;
+	color: white;
+}
+
+.date11 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 450px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date11:hover {
+	transform: color;
+	color: white;
+}
+
+.date12 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 480px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date12:hover {
+	transform: color;
+	color: white;
+}
+
+.date13 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 510px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date13:hover {
+	transform: color;
+	color: white;
+}
+
+.date14 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 540px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date14:hover {
+	transform: color;
+	color: white;
+}
+
+.date15 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 570px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date15:hover {
+	transform: color;
+	color: white;
+}
+
+.date16 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 600px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date16:hover {
+	transform: color;
+	color: white;
+}
+
+.date17 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 630px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date17:hover {
+	transform: color;
+	color: white;
+}
+
+.date18 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 660px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date18:hover {
+	transform: color;
+	color: white;
+}
+
+.date19 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 690px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date19:hover {
+	transform: color;
+	color: white;
+}
+
+.date20 {
+	width: 900px;
+	height: 100vh;
+	font-family: BBH Bartle;
+	margin-top: 720px;
+	position: absolute;
+	text-align: center;
+	font-size: 1.5em;
+	left: 5%;
+	transition: 0.5s;
+}
+.date20:hover {
+	transform: color;
+	color: white;
+}
+
+.two {
+	width: 1000px;
+	height: 100vh;
+	margin: auto;
+}
+
+.spotify {
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	background: url(../images/spotify.webp);
+	margin-top: 150px;
+	margin-left: 200px;
+	left: 4%;
+	background-size: cover;     
+}
+
+.spot {
+	position: absolute;
+	width: 900px;
+	height: 100px;
+	font-family: BBH Bartle;
+	font-size: 2em;
+	text-align: center;
+	margin-top: 185px;
+	left: 5%;
+	transition: 0.5s; 
+}
+
+.spot:hover {
+	transform: translateY(-10px);
+	color: white;
+	z-index: 2;
+}
+
+.applemusic {
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	background: url(../images/apple_music.webp);
+	margin-top: 300px;
+	margin-left: 200px;
+	left: 4%;
+	background-size: cover; 
+}
+
+.appl {
+	position: absolute;
+	width: 900px;
+	height: 100px;
+	font-family: BBH Bartle;
+	font-size: 2em;
+	text-align: center;
+	margin-top: 330px;
+	left: 12%;
+	transition: 0.5s;
+}
+
+.appl:hover {
+	transform: translateY(-10px);
+	color: white;
+	z-index: 2;
+}
+.soundcloud {
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	background: url(../images/soundcloud.png);
+	margin-top: 450px;
+	margin-left: 200px;
+	left: 4%;
+	background-size: cover; 
+}
+
+.sound {
+	position: absolute;
+	width: 900px;
+	height: 100px;
+	font-family: BBH Bartle;
+	font-size: 2em;
+	text-align: center;
+	margin-top: 480px;
+	left: 12%;
+	transition: 0.5s;
+} 
+
+.sound:hover {
+	transform: translateY(-10px);
+	color: white;
+	z-index: 2;
+}
+.amazonmusic {
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	background: url(../images/amazonmusic.png);
+	margin-top: 600px;
+	margin-left: 200px;
+	left: 4%;
+	background-size: cover; 
+}
+
+.amaz {
+	position: absolute;
+	width: 900px;
+	height: 100px;
+	font-family: BBH Bartle;
+	font-size: 2em;
+	text-align: center;
+	margin-top: 630px;
+	left: 14%;
+	transition: 0.5s;
+} 
+.amaz:hover {
+	transform: translateY(-10px);
+	color: white;
+	z-index: 2;
+}
+.ytmusic {
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	background: url(../images/youtube_music.webp);
+	margin-top: 750px;
+	margin-left: 200px;
+	left: 4%;
+	background-size: cover; 
+}
+
+.yt {
+	position: absolute;
+	width: 900px;
+	height: 100px;
+	font-family: BBH Bartle;
+	font-size: 2em;
+	text-align: center;
+	margin-top: 780px;
+	left: 16%;
+	transition: 0.5s;
+} 
+.yt:hover {
+	transform: translateY(-10px);
+	color: white;
+	z-index: 2;
+}
+.three {
+	width: 1000px;
+	height: 600px;
+	margin: auto;
+}
+
+.grid-container {
+	position: absolute;
+  	display: grid;
+  	grid-template-columns: repeat(3, 1fr); 
+  	gap: 50px; 
+  	margin-left: 145px;
+  	margin-top: 100px;
+ 
+ }
+
+.merch1 {
+	background: url(../images/merch1.png);
+	width: 200px;
+	height: auto;
+	background-size: cover;
+	transition: 0.5s;
+}
+
+.merch1:hover {
+	transform: scale(1.2);
+	z-index: 2;
+}
+
+.merch2 {
+	background: url(../images/merch2.png);
+	width: 200px;
+	height: auto;
+	background-size: cover;
+	transition: 0.5s;
+}
+
+.merch2:hover {
+	transform: scale(1.2);
+	z-index: 2;
+}
+
+.merch3 {
+	background: url(../images/merch3.png);
+	width: 150px;
+	height: auto;
+	background-size: cover;
+	transition: 0.5s;
+}
+
+.merch3:hover {
+	transform: scale(1.2);
+	z-index: 2;
+}
+
+.merch4 {
+	background: url(../images/merch4.png);
+	width: 200px;
+	height: auto;
+	background-size: cover;
+	transition: 0.5s;
+}
+
+.merch4:hover {
+	transform: scale(1.2);
+	z-index: 2;
+}
+
+.merch5 {
+	background: url(../images/merch5.png);
+	width: 200px;
+	height: auto;
+	background-size: cover;
+	transition: 0.5s;
+}
+.merch5:hover {
+	transform: scale(1.2);
+	z-index: 2;
+}
+
+.merch6 {
+	background: url(../images/merch6.png);
+	width: 200px;
+	height: auto;
+	background-size: cover;
+	transition: 0.5s;
+}
+
+.merch6:hover {
+	transform: scale(1.2);
+	z-index: 2;
+}
+
+.footer {
+	width: 100vw;
+	height: 100px;
+	background: black;
+}
